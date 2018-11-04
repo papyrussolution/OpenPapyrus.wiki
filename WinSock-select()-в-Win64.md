@@ -5,7 +5,6 @@
 
 `fd_set wset;`
 `FD_SET(S, &wset);`
-`FD_SET(S, &eset);`
 `assert(FD_ISSET(S, &wset));`
 
 Все из-за того, что первый член стурктуры fd_set является 4-байтовым целым, а последующий массив SOCKET[] состоит из
