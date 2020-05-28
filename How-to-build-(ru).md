@@ -9,8 +9,9 @@ OpenPapyrus установить в папку OpenPapyrus/ppy (сначала s
 
 ### 4. Открыть solution для Visual Studio
 В папке "OpenPapyrus\Src\BuildVC2015" открыть файл решения papyrus.sln, используя VS2015.
+Если вы используете Visual Studio 2017, то соответствующий проект находится в папке "OpenPapyrus\Src\BuildVC2017".
 
-Для более ранних версий VisualStudio можно использовать решение в папке OpenPapyrus\Src\BuildVC70.
+Для более ранних версий Visual Studio можно использовать решение в папке OpenPapyrus\Src\BuildVC70.
 
 ### 5. Настройка solution
 Выбрать активным проектом papyrus (клик правой кнопкой мыши по проекту papyrus -> Set as StartUP Project).
